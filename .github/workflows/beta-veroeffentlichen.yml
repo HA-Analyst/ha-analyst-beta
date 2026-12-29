@@ -1,0 +1,150 @@
+# Baut und verteilt die Beta von HA Analyst.
+#
+# Das Beta-Repository ist öffentlich, seine Protokolle auch. Deshalb wird die Ausgabe des
+# Baus unterdrückt: Fehlermeldungen des Compilers könnten Quelltextzeilen enthalten.
+# Keine Artefakte und keinen Cache anlegen. Startet nur von Hand.
+#
+#   probe      baut und startet das Image, lädt nichts hoch.
+#   image      baut und legt das Image bei GHCR ab. Beim ersten Mal ist es dort privat.
+#   freigeben  trägt die Version hier ein, erst dann sehen Tester sie. Bricht ab, solange
+#              sich das Image nicht ohne Anmeldung laden lässt.
+#
+# Secret HA_ANALYST_DEV_LESEN: Schlüssel mit „Contents: Read-only“ nur für HA-Analyst-Dev.
+name: Beta veröffentlichen
+
+on:
+  workflow_dispatch:
+    inputs:
+      schritt:
+        description: probe, image oder freigeben
+        required: true
+        type: choice
+        options: [probe, image, freigeben]
+      version:
+        description: Versionsnummer zur Bestätigung eintippen
+        required: true
+        type: string
+      quelle:
+        description: Branch der Quelle, nur für die Probe
+        default: main
+        type: string
+
+permissions: {}
+
+concurrency: beta-veroeffentlichen
+
+env:
+  IMAGE: ghcr.io/ha-analyst/ha-analyst-beta
+  QUELLE: HA-Analyst/HA-Analyst-Dev
+  VERSION: ${{ inputs.version }}
+
+jobs:
+  bauen:
+    if: github.ref == 'refs/heads/main' && inputs.schritt != 'freigeben'
+    strategy:
+      matrix:
+        include:
+          - { arch: amd64, os: ubuntu-24.04 }
+          - { arch: aarch64, os: ubuntu-24.04-arm }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    permissions:
+      packages: write
+    env:
+      TAG: ${{ inputs.version }}-${{ matrix.arch }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          repository: ${{ env.QUELLE }}
+          ref: ${{ inputs.schritt == 'probe' && inputs.quelle || 'main' }}
+          token: ${{ secrets.HA_ANALYST_DEV_LESEN }}
+          persist-credentials: false
+      - name: Paket bauen und Version vergleichen
+        run: |
+          test "$(cat ha_analyst_next/VERSION)" = "$VERSION"
+          python3 -B ha_analyst_next/tools/build_release.py "$RUNNER_TEMP/paket.zip" >/dev/null 2>&1
+          unzip -q "$RUNNER_TEMP/paket.zip" -d "$RUNNER_TEMP/paket"
+      - name: Image bauen
+        run: |
+          docker build -f verteilung/Dockerfile.beta -t "$IMAGE:$TAG" \
+            --label io.hass.type=app \
+            --label "io.hass.version=$VERSION" \
+            --label "io.hass.arch=${{ matrix.arch }}" \
+            "$RUNNER_TEMP/paket/ha_analyst" >/dev/null 2>&1 \
+            || { echo "::error::Bau fehlgeschlagen, Ausgabe absichtlich unterdrückt"; exit 1; }
+      - name: Image starten
+        run: |
+          mkdir -p "$RUNNER_TEMP/ha" "$RUNNER_TEMP/data"
+          echo '{"language":"de","log_level":"info"}' > "$RUNNER_TEMP/data/options.json"
+          docker run -d --name probe -v "$RUNNER_TEMP/ha:/homeassistant" \
+            -v "$RUNNER_TEMP/data:/data" "$IMAGE:$TAG" >/dev/null
+          for i in $(seq 30); do
+            docker logs probe 2>&1 | grep -q "Oberfläche bereit" && { echo "App startet"; exit 0; }
+            sleep 2
+          done
+          echo "::error::App startet nicht"; exit 1
+      - name: Bei GHCR ablegen
+        if: inputs.schritt == 'image'
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "$TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          if docker manifest inspect "$IMAGE:$VERSION" >/dev/null 2>&1; then
+            echo "::error::$IMAGE:$VERSION gibt es schon"; exit 1
+          fi
+          docker push "$IMAGE:$TAG"
+
+  zusammenfassen:
+    needs: bauen
+    if: inputs.schritt == 'image'
+    runs-on: ubuntu-24.04
+    permissions:
+      packages: write
+    steps:
+      - name: Beide Architekturen unter einer Nummer zusammenfassen
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "$TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          docker buildx imagetools create -t "$IMAGE:$VERSION" "$IMAGE:$VERSION-amd64" "$IMAGE:$VERSION-aarch64"
+
+  freigeben:
+    if: github.ref == 'refs/heads/main' && inputs.schritt == 'freigeben'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          path: beta
+      - uses: actions/checkout@v6
+        with:
+          repository: ${{ env.QUELLE }}
+          ref: main
+          token: ${{ secrets.HA_ANALYST_DEV_LESEN }}
+          persist-credentials: false
+          path: quelle
+      - name: Image muss ohne Anmeldung ladbar sein
+        run: |
+          test "$(cat quelle/ha_analyst_next/VERSION)" = "$VERSION"
+          name="${IMAGE#ghcr.io/}"
+          token="$(curl -fsS "https://ghcr.io/token?scope=repository:$name:pull" | jq -r .token)" || token=""
+          if ! curl -fsS -o /dev/null -H "Authorization: Bearer $token" \
+              -H "Accept: application/vnd.oci.image.index.v1+json" \
+              "https://ghcr.io/v2/$name/manifests/$VERSION"; then
+            echo "::error::$IMAGE:$VERSION fehlt oder ist noch nicht öffentlich"; exit 1
+          fi
+      - name: Version eintragen
+        run: |
+          (cd quelle && python3 -B ha_analyst_next/tools/build_release.py "$RUNNER_TEMP/paket.zip") >/dev/null 2>&1
+          unzip -q "$RUNNER_TEMP/paket.zip" -d "$RUNNER_TEMP/paket"
+          python3 -B quelle/verteilung/verteilung_bauen.py "$RUNNER_TEMP/paket/ha_analyst" "$RUNNER_TEMP/neu" \
+            --adresse "https://github.com/$GITHUB_REPOSITORY" --image "$IMAGE"
+          cd beta
+          rm -rf ha_analyst
+          cp -r "$RUNNER_TEMP/neu/." .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "HA Analyst $VERSION"
+          git push origin HEAD:main
