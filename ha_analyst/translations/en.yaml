@@ -1,0 +1,64 @@
+configuration:
+  language:
+    name: "🌐 Language"
+    description: "Language of the interface: de for German, en for English."
+  log_level:
+    name: "📋 Log detail"
+    description: "Use info for everyday operation and debug, the most detailed level, for troubleshooting."
+  heating_program_auto_entity_id:
+    name: "🔥 Automatic: trigger"
+    description: "Entity that starts the program: button, scene or script. Easier in HA Analyst under “General settings”."
+  heating_program_auto_expected_state:
+    name: "🔥 Automatic: expected feedback"
+    description: "Value that “Program feedback” reports while this program is running."
+  heating_program_auto_action_label:
+    name: "🔥 Automatic: custom name"
+    description: "Label shown in HA Analyst. Leave empty for the default name."
+  heating_program_setback_entity_id:
+    name: "🔥 Setback: trigger"
+    description: "Entity that starts the program: button, scene or script. Easier in HA Analyst under “General settings”."
+  heating_program_setback_expected_state:
+    name: "🔥 Setback: expected feedback"
+    description: "Value that “Program feedback” reports while this program is running."
+  heating_program_setback_action_label:
+    name: "🔥 Setback: custom name"
+    description: "Label shown in HA Analyst. Leave empty for the default name."
+  heating_program_holiday_entity_id:
+    name: "🔥 Holiday: trigger"
+    description: "Entity that starts the program: button, scene or script. Easier in HA Analyst under “General settings”."
+  heating_program_holiday_expected_state:
+    name: "🔥 Holiday: expected feedback"
+    description: "Value that “Program feedback” reports while this program is running."
+  heating_program_holiday_action_label:
+    name: "🔥 Holiday: custom name"
+    description: "Label shown in HA Analyst. Leave empty for the default name."
+  heating_program_verification_mode:
+    name: "🔥 Confirm heating program"
+    description: "confirmed waits for feedback from the heating system, action_only just triggers."
+  heating_program_confirm:
+    name: "🔥 Heating program: ask first"
+    description: "Asks before a heating program is switched."
+  heating_profile_feedback_entity_id:
+    name: "🔥 Program feedback"
+    description: "Entity that reports the running heating program: sensor, select or input_select."
+  heating_mode_feedback_entity_id:
+    name: "🔥 Mode feedback"
+    description: "Entity that reports the operating mode of the heating system."
+  heating_enabled_feedback_entity_id:
+    name: "🔥 Heating on/off feedback"
+    description: "Entity that reports whether the heating system is on."
+  openccu_link_host:
+    name: "🔗 OpenCCU: network name"
+    description: "Only for OpenCCU users. Name or IPv4 address, either one is enough."
+  openccu_link_ipv4:
+    name: "🔗 OpenCCU: IPv4 address"
+    description: "Only used when the name is empty."
+  openccu_link_readonly_enabled:
+    name: "🔗 OpenCCU: read device links"
+    description: "Shows direct links between devices. Nothing is changed on the OpenCCU."
+  openccu_valve_exercise_readonly_enabled:
+    name: "🔗 OpenCCU: read the descaling run"
+    description: "Reads weekday and time of the descaling run of heating manifolds and radiator thermostats."
+  alarm_pin_reset:
+    name: "🔒 Reset the alarm PIN"
+    description: "Only for a forgotten PIN: turn on, save and restart HA Analyst. The PIN is deleted and the lock is open. Turn it off again afterwards."

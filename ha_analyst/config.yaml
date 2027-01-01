@@ -1,0 +1,58 @@
+name: "HA Analyst"
+version: "0.1.00.02"
+image: "ghcr.io/ha-analyst/ha-analyst-beta"
+url: "https://github.com/HA-Analyst/ha-analyst-beta"
+slug: "ha_analyst"
+description: "Dein Zuhause auf einen Blick: Räume, Licht, Heizung, Medien, Kameras und Energie ansehen und bedienen."
+arch:
+  - amd64
+  - aarch64
+startup: application
+boot: auto
+init: true
+ingress: true
+ingress_port: 8099
+ingress_entry: /resident/
+panel_icon: mdi:home-analytics
+panel_title: "HA Analyst"
+panel_admin: false
+backup: cold
+homeassistant_api: true
+hassio_api: false
+map:
+  - type: homeassistant_config
+    read_only: false
+    path: /homeassistant
+discovery:
+  - ha_analyst
+auth_api: false
+docker_api: false
+host_network: false
+options:
+  language: de
+  log_level: info
+# Order here is the order on the Home Assistant configuration page. Optional
+# entries ("?") deliberately have no default: Home Assistant then hides them
+# until they are used. Never rename or nest a key, saved values would be lost.
+schema:
+  language: str
+  log_level: list(debug|info|warning|error)
+  heating_program_auto_entity_id: str?
+  heating_program_auto_expected_state: str?
+  heating_program_auto_action_label: str?
+  heating_program_setback_entity_id: str?
+  heating_program_setback_expected_state: str?
+  heating_program_setback_action_label: str?
+  heating_program_holiday_entity_id: str?
+  heating_program_holiday_expected_state: str?
+  heating_program_holiday_action_label: str?
+  heating_program_verification_mode: list(confirmed|action_only)?
+  heating_program_confirm: bool?
+  heating_profile_feedback_entity_id: str?
+  heating_mode_feedback_entity_id: str?
+  heating_enabled_feedback_entity_id: str?
+  openccu_link_host: str?
+  openccu_link_ipv4: str?
+  openccu_link_readonly_enabled: bool?
+  openccu_valve_exercise_readonly_enabled: bool?
+  alarm_pin_reset: bool?

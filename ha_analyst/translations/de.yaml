@@ -1,0 +1,64 @@
+configuration:
+  language:
+    name: "🌐 Sprache"
+    description: "Sprache der Oberfläche: de für Deutsch, en für Englisch."
+  log_level:
+    name: "📋 Umfang des Protokolls"
+    description: "Für den Alltag info. Bei der Fehlersuche debug, das zeigt am meisten."
+  heating_program_auto_entity_id:
+    name: "🔥 Automatik: Auslöser"
+    description: "Entität, die das Programm startet: button, scene oder script. Einfacher in HA Analyst unter „Allgemeine Einstellungen“."
+  heating_program_auto_expected_state:
+    name: "🔥 Automatik: erwartete Rückmeldung"
+    description: "Wert, den „Rückmeldung Programm“ meldet, wenn dieses Programm läuft."
+  heating_program_auto_action_label:
+    name: "🔥 Automatik: eigener Name"
+    description: "Beschriftung in HA Analyst. Leer lassen für den Standardnamen."
+  heating_program_setback_entity_id:
+    name: "🔥 Absenkung: Auslöser"
+    description: "Entität, die das Programm startet: button, scene oder script. Einfacher in HA Analyst unter „Allgemeine Einstellungen“."
+  heating_program_setback_expected_state:
+    name: "🔥 Absenkung: erwartete Rückmeldung"
+    description: "Wert, den „Rückmeldung Programm“ meldet, wenn dieses Programm läuft."
+  heating_program_setback_action_label:
+    name: "🔥 Absenkung: eigener Name"
+    description: "Beschriftung in HA Analyst. Leer lassen für den Standardnamen."
+  heating_program_holiday_entity_id:
+    name: "🔥 Urlaub: Auslöser"
+    description: "Entität, die das Programm startet: button, scene oder script. Einfacher in HA Analyst unter „Allgemeine Einstellungen“."
+  heating_program_holiday_expected_state:
+    name: "🔥 Urlaub: erwartete Rückmeldung"
+    description: "Wert, den „Rückmeldung Programm“ meldet, wenn dieses Programm läuft."
+  heating_program_holiday_action_label:
+    name: "🔥 Urlaub: eigener Name"
+    description: "Beschriftung in HA Analyst. Leer lassen für den Standardnamen."
+  heating_program_verification_mode:
+    name: "🔥 Heizprogramm bestätigen"
+    description: "confirmed wartet auf die Rückmeldung der Heizung, action_only löst nur aus."
+  heating_program_confirm:
+    name: "🔥 Heizprogramm: vorher nachfragen"
+    description: "Fragt nach, bevor ein Heizprogramm umgeschaltet wird."
+  heating_profile_feedback_entity_id:
+    name: "🔥 Rückmeldung Programm"
+    description: "Entität, die das laufende Heizprogramm meldet: sensor, select oder input_select."
+  heating_mode_feedback_entity_id:
+    name: "🔥 Rückmeldung Betriebsart"
+    description: "Entität, die die Betriebsart der Heizung meldet."
+  heating_enabled_feedback_entity_id:
+    name: "🔥 Rückmeldung Heizung ein/aus"
+    description: "Entität, die meldet, ob die Heizung eingeschaltet ist."
+  openccu_link_host:
+    name: "🔗 OpenCCU: Name im Netzwerk"
+    description: "Nur für Nutzer einer OpenCCU. Name oder IPv4-Adresse, eines von beiden genügt."
+  openccu_link_ipv4:
+    name: "🔗 OpenCCU: IPv4-Adresse"
+    description: "Wird nur verwendet, wenn der Name leer ist."
+  openccu_link_readonly_enabled:
+    name: "🔗 OpenCCU: Geräteverknüpfungen lesen"
+    description: "Zeigt direkte Verknüpfungen zwischen Geräten. An der OpenCCU wird nichts verändert."
+  openccu_valve_exercise_readonly_enabled:
+    name: "🔗 OpenCCU: Entkalkungsfahrt lesen"
+    description: "Liest Wochentag und Uhrzeit der Entkalkungsfahrt von Heizkreisverteilern und Heizkörperthermostaten."
+  alarm_pin_reset:
+    name: "🔒 Alarm-PIN zurücksetzen"
+    description: "Nur bei vergessenem PIN: einschalten, speichern und HA Analyst neu starten. Der PIN wird gelöscht, das Schloss ist offen. Danach wieder ausschalten."
