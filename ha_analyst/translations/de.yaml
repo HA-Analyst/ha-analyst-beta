@@ -4,7 +4,7 @@ configuration:
     description: "Sprache der Oberfläche: de für Deutsch, en für Englisch."
   log_level:
     name: "📋 Umfang des Protokolls"
-    description: "Für den Alltag info. Bei der Fehlersuche debug, das zeigt am meisten."
+    description: "Für den Alltag error, das zeigt nur Fehler. Bei der Fehlersuche debug, das zeigt am meisten. Die Startmeldungen erscheinen immer."
   heating_program_auto_entity_id:
     name: "🔥 Automatik: Auslöser"
     description: "Entität, die das Programm startet: button, scene oder script. Einfacher in HA Analyst unter „Allgemeine Einstellungen“."

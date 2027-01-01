@@ -1,5 +1,5 @@
 name: "HA Analyst"
-version: "0.1.00.09"
+version: "0.1.00.23"
 image: "ghcr.io/ha-analyst/ha-analyst-beta"
 url: "https://github.com/HA-Analyst/ha-analyst-beta"
 slug: "ha_analyst"
@@ -30,7 +30,7 @@ docker_api: false
 host_network: false
 options:
   language: de
-  log_level: info
+  log_level: error
 # Order here is the order on the Home Assistant configuration page. Optional
 # entries ("?") deliberately have no default: Home Assistant then hides them
 # until they are used. Never rename or nest a key, saved values would be lost.

@@ -4,7 +4,7 @@ configuration:
     description: "Language of the interface: de for German, en for English."
   log_level:
     name: "📋 Log detail"
-    description: "Use info for everyday operation and debug, the most detailed level, for troubleshooting."
+    description: "Use error for everyday operation, it shows errors only, and debug, the most detailed level, for troubleshooting. Startup messages always appear."
   heating_program_auto_entity_id:
     name: "🔥 Automatic: trigger"
     description: "Entity that starts the program: button, scene or script. Easier in HA Analyst under “General settings”."

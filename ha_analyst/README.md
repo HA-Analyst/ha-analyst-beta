@@ -1,4 +1,4 @@
-![Version: 0.1.00.09](data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22124%22%20height%3D%2220%22%3E%3Cpath%20fill%3D%22%23555%22%20d%3D%22M0%200h56v20H0z%22%2F%3E%3Cpath%20fill%3D%22%230f73b8%22%20d%3D%22M56%200h68v20H56z%22%2F%3E%3Cg%20fill%3D%22%23fff%22%20font-family%3D%22Verdana%2CDejaVu%20Sans%2Csans-serif%22%20font-size%3D%2211%22%3E%3Ctext%20x%3D%226%22%20y%3D%2214%22%20textLength%3D%2244%22%20lengthAdjust%3D%22spacingAndGlyphs%22%3EVersion%3C%2Ftext%3E%3Ctext%20x%3D%2262%22%20y%3D%2214%22%20textLength%3D%2256%22%20lengthAdjust%3D%22spacingAndGlyphs%22%3E0.1.00.09%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E)
+![Version: 0.1.00.23](data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22124%22%20height%3D%2220%22%3E%3Cpath%20fill%3D%22%23555%22%20d%3D%22M0%200h56v20H0z%22%2F%3E%3Cpath%20fill%3D%22%230f73b8%22%20d%3D%22M56%200h68v20H56z%22%2F%3E%3Cg%20fill%3D%22%23fff%22%20font-family%3D%22Verdana%2CDejaVu%20Sans%2Csans-serif%22%20font-size%3D%2211%22%3E%3Ctext%20x%3D%226%22%20y%3D%2214%22%20textLength%3D%2244%22%20lengthAdjust%3D%22spacingAndGlyphs%22%3EVersion%3C%2Ftext%3E%3Ctext%20x%3D%2262%22%20y%3D%2214%22%20textLength%3D%2256%22%20lengthAdjust%3D%22spacingAndGlyphs%22%3E0.1.00.23%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E)
 ![Status: Beta](data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2287%22%20height%3D%2220%22%3E%3Cpath%20fill%3D%22%23555%22%20d%3D%22M0%200h49v20H0z%22%2F%3E%3Cpath%20fill%3D%22%23b85c00%22%20d%3D%22M49%200h38v20H49z%22%2F%3E%3Cg%20fill%3D%22%23fff%22%20font-family%3D%22Verdana%2CDejaVu%20Sans%2Csans-serif%22%20font-size%3D%2211%22%3E%3Ctext%20x%3D%226%22%20y%3D%2214%22%20textLength%3D%2237%22%20lengthAdjust%3D%22spacingAndGlyphs%22%3EStatus%3C%2Ftext%3E%3Ctext%20x%3D%2255%22%20y%3D%2214%22%20textLength%3D%2226%22%20lengthAdjust%3D%22spacingAndGlyphs%22%3EBeta%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E)
 ![Home Assistant: ab 2026.9](data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22175%22%20height%3D%2220%22%3E%3Cpath%20fill%3D%22%23555%22%20d%3D%22M0%200h105v20H0z%22%2F%3E%3Cpath%20fill%3D%22%230b7fab%22%20d%3D%22M105%200h70v20H105z%22%2F%3E%3Cg%20fill%3D%22%23fff%22%20font-family%3D%22Verdana%2CDejaVu%20Sans%2Csans-serif%22%20font-size%3D%2211%22%3E%3Ctext%20x%3D%226%22%20y%3D%2214%22%20textLength%3D%2293%22%20lengthAdjust%3D%22spacingAndGlyphs%22%3EHome%20Assistant%3C%2Ftext%3E%3Ctext%20x%3D%22111%22%20y%3D%2214%22%20textLength%3D%2258%22%20lengthAdjust%3D%22spacingAndGlyphs%22%3Eab%202026.9%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E)
 ![Daten: bleiben lokal](data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22138%22%20height%3D%2220%22%3E%3Cpath%20fill%3D%22%23555%22%20d%3D%22M0%200h47v20H0z%22%2F%3E%3Cpath%20fill%3D%22%233a7d0a%22%20d%3D%22M47%200h91v20H47z%22%2F%3E%3Cg%20fill%3D%22%23fff%22%20font-family%3D%22Verdana%2CDejaVu%20Sans%2Csans-serif%22%20font-size%3D%2211%22%3E%3Ctext%20x%3D%226%22%20y%3D%2214%22%20textLength%3D%2235%22%20lengthAdjust%3D%22spacingAndGlyphs%22%3EDaten%3C%2Ftext%3E%3Ctext%20x%3D%2253%22%20y%3D%2214%22%20textLength%3D%2279%22%20lengthAdjust%3D%22spacingAndGlyphs%22%3Ebleiben%20lokal%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E)
@@ -7,6 +7,45 @@
 📖 **[Handbuch öffnen (PDF)](https://github.com/HA-Analyst/ha-analyst-beta/blob/main/HA_Analyst_Handbuch.pdf)**: Einrichtung, Bedienung und Hinweise für Tester
 
 [![Mit PayPal unterstützen](data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22239%22%20height%3D%2240%22%3E%3Crect%20width%3D%22239%22%20height%3D%2240%22%20rx%3D%228%22%20fill%3D%22%23ffc439%22%2F%3E%3Cpath%20fill%3D%22%23b3261e%22%20d%3D%22M24%2029l-7.4-7.1a4.7%204.7%200%200%201%206.6-6.7l.8.8.8-.8a4.7%204.7%200%200%201%206.6%206.7z%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2225%22%20textLength%3D%22181%22%20lengthAdjust%3D%22spacingAndGlyphs%22%20fill%3D%22%231f2328%22%20font-family%3D%22Verdana%2CDejaVu%20Sans%2Csans-serif%22%20font-size%3D%2214%22%20font-weight%3D%22bold%22%3EMit%20PayPal%20unterst%C3%BCtzen%3C%2Ftext%3E%3C%2Fsvg%3E)](https://www.paypal.com/donate/?hosted_button_id=CBZNHFP3ZFLV4)
+
+## 0.1.00.23 – Datenschutz, Verläufe und stabile Verbindung
+
+> 📦 **In diesem Paket:** alle Änderungen von 0.1.00.10 bis 0.1.00.23.
+
+> 🔄 **Nach dem Update:** Hast du schon eine Datei für die Fehlersuche oder eine Fachdiagnose erstellt, lösche sie und erstelle bei Bedarf eine neue. Ältere Dateien enthalten noch persönliche Angaben.
+
+### ✨ Neu
+
+- **Verläufe & Trends:** Unter „Haus & mehr“ vergleichst du Temperatur, Luftfeuchte, Verbrauch und andere Messwerte über Tage, Wochen, Monate und Jahre, auch mit dem Vorjahr oder einem zweiten Messwert. Die Werte kommen direkt aus der Langzeitstatistik von Home Assistant.
+- **Fehler melden ohne Umwege:** Unter „Fehler erkennen & melden“ hängt die Datei für die Fehlersuche schon am E-Mail-Entwurf, zusammen mit deinen Bildern. Möchtest du sie nicht mitschicken, nimmst du das Häkchen heraus. Gesendet wird weiterhin nichts von selbst.
+- **Fühler je Raum wählen:** Unter „Konfiguration → Wetter & Raumwerte“ bestimmst du für jeden Raum, welcher Fühler für Temperatur und Luftfeuchte gilt.
+- **Warmwasser:** Die Seite „Heizung“ zeigt Speicher- und Solltemperatur des Warmwassers, auch wenn die Heizung sie nur als einzelne Messwerte liefert.
+- **Eigene Wörter:** Unter „Gestaltung → Karten & Texte“ benennst du jetzt auch Etage, Fenster, Tür, Garagentor, Rollo, Steckdose, Strom, Wasser und Gas selbst.
+
+### 👁️ Oberfläche
+
+- **Nur noch eine Datei für die Fehlersuche:** Sie steht ganz oben unter „Fehler erkennen & melden“ und enthält auch die Angaben zu Energie, Batterien und Wetter. Der Menüpunkt „Beta- und Diagnoseexporte“ mit seinen Einzeldateien ist entfallen. Was in der Datei steht und was nicht, klappst du dort auf.
+- **Medien überall gleich:** Fernseher, Receiver und Lautsprecher öffnen auf der Raumseite und über die Schnellwahl dasselbe Fenster wie unter „Medien“.
+- **Versionshistorie:** Die Seite zeigt die neuesten Versionen und wächst nicht mehr unbegrenzt.
+
+### ⚙️ Technik
+
+- **Ruhigeres Protokoll:** Voreingestellt ist jetzt „error“, im laufenden Betrieb stehen dort also nur noch Fehler. Hast du die Konfiguration schon einmal gespeichert, gilt dein bisheriger Wert weiter.
+- **Protokoll verstehen:** In „Hilfe & FAQ“ steht jetzt, was die WebSocket- und Verbindungsmeldungen bedeuten.
+
+### 🔧 Behoben
+
+- **Persönliches in der Datei für die Fehlersuche:** Sie verrät nicht mehr, wer zu Hause ist, und enthält weder Standort noch Werte von Handys und Uhren oder Gesundheitsdaten. Die Namen deiner Personen und E-Mail-Adressen werden ersetzt, auch in Gerätenamen. Andere selbst vergebene Namen bleiben stehen, schau also vor dem Weitergeben hinein.
+- **Verbindung bleibt bestehen:** Kommt ein Gerät dazu oder ändert sich etwas in Home Assistant, baut HA Analyst die Verbindung nicht mehr neu auf. Die Seiten bleiben gefüllt. Das hilft vor allem großen Häusern.
+- **Zigbee2MQTT:** Die Abfrage startet nicht mehr bei jeder Geräteänderung neu. Ist Zigbee2MQTT nicht erreichbar, steht das nur noch einmal im Protokoll.
+- **Raumwerte:** Taupunkt, Frostpunkt und Temperaturen von Warmwasser, Akkus oder Geräten gelten nicht mehr als Raumtemperatur. Meldet ein Feuchtefühler nichts, springt ein anderer aus demselben Raum ein.
+- **Wetterstation:** Misst eine Station innen und außen, nimmt HA Analyst den Außenwert. Regen pro Stunde und Außenhelligkeit kommen ebenfalls an.
+- **Wetterwarnungen:** Warnungen für die Region stehen unter „Sicherheit“ in einem eigenen Abschnitt und nicht mehr bei „Gefahr & Manipulation“.
+
+### 💛 Danke
+
+- An den Tester, der vor dem Verschicken in die Datei für die Fehlersuche geschaut und uns auf die persönlichen Angaben hingewiesen hat.
+- An den Tester, der sein Haus Punkt für Punkt durchgegangen ist und die vielen Neuabgleiche im Protokoll bemerkt hat.
 
 ## 0.1.00.09 – Läuft gerade, Raumfotos und große Häuser
 

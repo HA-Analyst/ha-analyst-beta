@@ -1,3 +1,42 @@
+## 0.1.00.23 – Datenschutz, Verläufe und stabile Verbindung
+
+> 📦 **In diesem Paket:** alle Änderungen von 0.1.00.10 bis 0.1.00.23.
+
+> 🔄 **Nach dem Update:** Hast du schon eine Datei für die Fehlersuche oder eine Fachdiagnose erstellt, lösche sie und erstelle bei Bedarf eine neue. Ältere Dateien enthalten noch persönliche Angaben.
+
+### ✨ Neu
+
+- **Verläufe & Trends:** Unter „Haus & mehr“ vergleichst du Temperatur, Luftfeuchte, Verbrauch und andere Messwerte über Tage, Wochen, Monate und Jahre, auch mit dem Vorjahr oder einem zweiten Messwert. Die Werte kommen direkt aus der Langzeitstatistik von Home Assistant.
+- **Fehler melden ohne Umwege:** Unter „Fehler erkennen & melden“ hängt die Datei für die Fehlersuche schon am E-Mail-Entwurf, zusammen mit deinen Bildern. Möchtest du sie nicht mitschicken, nimmst du das Häkchen heraus. Gesendet wird weiterhin nichts von selbst.
+- **Fühler je Raum wählen:** Unter „Konfiguration → Wetter & Raumwerte“ bestimmst du für jeden Raum, welcher Fühler für Temperatur und Luftfeuchte gilt.
+- **Warmwasser:** Die Seite „Heizung“ zeigt Speicher- und Solltemperatur des Warmwassers, auch wenn die Heizung sie nur als einzelne Messwerte liefert.
+- **Eigene Wörter:** Unter „Gestaltung → Karten & Texte“ benennst du jetzt auch Etage, Fenster, Tür, Garagentor, Rollo, Steckdose, Strom, Wasser und Gas selbst.
+
+### 👁️ Oberfläche
+
+- **Nur noch eine Datei für die Fehlersuche:** Sie steht ganz oben unter „Fehler erkennen & melden“ und enthält auch die Angaben zu Energie, Batterien und Wetter. Der Menüpunkt „Beta- und Diagnoseexporte“ mit seinen Einzeldateien ist entfallen. Was in der Datei steht und was nicht, klappst du dort auf.
+- **Medien überall gleich:** Fernseher, Receiver und Lautsprecher öffnen auf der Raumseite und über die Schnellwahl dasselbe Fenster wie unter „Medien“.
+- **Versionshistorie:** Die Seite zeigt die neuesten Versionen und wächst nicht mehr unbegrenzt.
+
+### ⚙️ Technik
+
+- **Ruhigeres Protokoll:** Voreingestellt ist jetzt „error“, im laufenden Betrieb stehen dort also nur noch Fehler. Hast du die Konfiguration schon einmal gespeichert, gilt dein bisheriger Wert weiter.
+- **Protokoll verstehen:** In „Hilfe & FAQ“ steht jetzt, was die WebSocket- und Verbindungsmeldungen bedeuten.
+
+### 🔧 Behoben
+
+- **Persönliches in der Datei für die Fehlersuche:** Sie verrät nicht mehr, wer zu Hause ist, und enthält weder Standort noch Werte von Handys und Uhren oder Gesundheitsdaten. Die Namen deiner Personen und E-Mail-Adressen werden ersetzt, auch in Gerätenamen. Andere selbst vergebene Namen bleiben stehen, schau also vor dem Weitergeben hinein.
+- **Verbindung bleibt bestehen:** Kommt ein Gerät dazu oder ändert sich etwas in Home Assistant, baut HA Analyst die Verbindung nicht mehr neu auf. Die Seiten bleiben gefüllt. Das hilft vor allem großen Häusern.
+- **Zigbee2MQTT:** Die Abfrage startet nicht mehr bei jeder Geräteänderung neu. Ist Zigbee2MQTT nicht erreichbar, steht das nur noch einmal im Protokoll.
+- **Raumwerte:** Taupunkt, Frostpunkt und Temperaturen von Warmwasser, Akkus oder Geräten gelten nicht mehr als Raumtemperatur. Meldet ein Feuchtefühler nichts, springt ein anderer aus demselben Raum ein.
+- **Wetterstation:** Misst eine Station innen und außen, nimmt HA Analyst den Außenwert. Regen pro Stunde und Außenhelligkeit kommen ebenfalls an.
+- **Wetterwarnungen:** Warnungen für die Region stehen unter „Sicherheit“ in einem eigenen Abschnitt und nicht mehr bei „Gefahr & Manipulation“.
+
+### 💛 Danke
+
+- An den Tester, der vor dem Verschicken in die Datei für die Fehlersuche geschaut und uns auf die persönlichen Angaben hingewiesen hat.
+- An den Tester, der sein Haus Punkt für Punkt durchgegangen ist und die vielen Neuabgleiche im Protokoll bemerkt hat.
+
 ## 0.1.00.09 – Läuft gerade, Raumfotos und große Häuser
 
 > 📦 **In diesem Paket:** alle Änderungen von 0.1.00.03 bis 0.1.00.09.
