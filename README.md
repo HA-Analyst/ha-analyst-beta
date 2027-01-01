@@ -10,6 +10,10 @@ HA Analyst zeigt dein Zuhause auf einen Blick und lässt dich Räume, Licht, Hei
 
 Updates erscheinen danach wie bei jeder anderen App in Home Assistant.
 
+## Handbuch
+
+Einrichtung, Bedienung und Hinweise für Tester stehen im [Handbuch (PDF)](https://github.com/HA-Analyst/ha-analyst-beta/blob/main/HA_Analyst_Handbuch.pdf).
+
 ## Rechte
 
 HA Analyst ist proprietäre Software und kein Open Source. Alle Rechte vorbehalten. Dieses Repository enthält nur die Angaben, die Home Assistant zum Installieren braucht, nicht den Quelltext.
