@@ -1,3 +1,19 @@
+## 0.1.00.32 – Mit echten Geräten geprüft
+
+> 📦 **In diesem Paket:** alle Änderungen von 0.1.00.32 bis 0.1.00.32.
+
+### ✨ Neu
+
+- **Mehr Messwerte erkannt**, auch wenn Home Assistant nicht sagt, was gemessen wird: Feinstaub, Luftqualität, Radon, Regen, Blindleistung, Stromtarif, Entfernung, Ladezustand und vieles mehr.
+- **Genauere Bezeichnungen** unter „Erkennen & Verstehen“, zum Beispiel „Feinstaub“, „Stromtarif“ oder „Heizung im Gerät“.
+- **Kürzere Liste unter „Nachprüfen“:** HA Analyst fragt nur noch, wenn Name und Einheit wirklich nichts verraten. Deine eigenen Zuordnungen gelten weiter und haben Vorrang.
+
+### 🔧 Behoben
+
+- **Erkennung bleibt nicht mehr hängen:** Bei Geräten mit Namen wie „Filter clean status“, zum Beispiel an manchen Zigbee-Klimaanlagen und Luftreinigern, wurde HA Analyst mit dem Einordnen nicht fertig.
+- **Heizung im Gerät ist keine Heizung:** Die Beheizung eines Akkus oder einer Satellitenschüssel zählt nicht mehr als Heizung im Haus.
+- **Werte einer Wärmepumpe** gelten nicht mehr als Pumpe, nur weil das Wort im Gerätenamen steckt.
+
 ## 0.1.00.31 – Geräte vieler Hersteller richtig erkennen
 
 > 📦 **In diesem Paket:** alle Änderungen von 0.1.00.24 bis 0.1.00.31.
