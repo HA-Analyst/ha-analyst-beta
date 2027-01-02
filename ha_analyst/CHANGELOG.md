@@ -1,3 +1,32 @@
+## 0.1.00.31 – Geräte vieler Hersteller richtig erkennen
+
+> 📦 **In diesem Paket:** alle Änderungen von 0.1.00.24 bis 0.1.00.31.
+
+> 🔄 **Nach dem Update:** „Heizung“ heißt jetzt „Heizung & Klima“. Das Warmwasser findest du bei „Energie“, die Ventilatoren bei „Heizung & Klima“. Deine eigenen Zuordnungen und Namen bleiben erhalten.
+
+### ✨ Neu
+
+- **Wetterstationen vieler Hersteller:** Ecowitt, Netatmo, Tempest, Davis, Bresser, Ambient Weather, Homematic IP, Tuya, KNX und weitere liefern von selbst die richtigen Außenwerte, auch wenn die Station aus mehreren Geräten besteht. Ohne Station gilt ein Fühler auf Balkon, Terrasse oder im Garten als Außenwert.
+- **Mehr Gefahrenmelder:** Melder für Rauch, Kohlenmonoxid, Gas, Hitze, Glasbruch und Wasser, die Home Assistant ohne Geräteklasse liefert, etwa über MQTT oder KNX, stehen jetzt unter „Sicherheit“. Bei Rauch, Kohlenmonoxid und Wasser kommt auch die Nachricht, wenn du sie eingeschaltet hast.
+- **Tore und Markisen:** Garagentor, Hoftor und Einfahrtstor gelten nicht mehr als Rollo. Du öffnest, stoppst und schließt sie einzeln. Auch Markise, Dachfenster und Lüftungsklappe bedienst du einzeln, „Alle Rollos“ bewegt sie nicht mit.
+- **Mehr aus dem Alltag erkannt:** Müllabfuhr, Feiertage, Pakete, Pollen, Heizöl, Pellets, Poolwerte, Toner, Filter, Saug- und Mähroboter, Fahrzeuge und vieles mehr bekommen unter „Erkennen & Verstehen“ einen Namen und einen Bereich. Die Liste unter „Nachprüfen“ wird dadurch kürzer.
+- **Selbst zuordnen:** Unter „Erkennen & Verstehen“ kannst du jetzt auch Rollladen, Markise, Garagentor und Tor wählen, falls HA Analyst danebenliegt.
+
+### 👁️ Oberfläche
+
+- **Heizung & Klima:** Der Bereich „Heizung“ hat überall einen neuen Namen. Hast du ihn selbst benannt, bleibt dein Name. Die Ventilatoren stehen jetzt dort unter den Thermostaten und nicht mehr beim Licht.
+- **Warmwasser bei der Energie:** Speichertemperaturen und Sollwert stehen auf der Seite „Energie“ im Bereich „Warmwasseraufbereitung“.
+
+### 🔧 Behoben
+
+- **Fehlende Lampen, Raumwerte und Thermostate:** Ein einziges Gerät mit einem ungewöhnlichen Wert konnte einen ganzen Bereich leeren. Das passiert bei Lichtfarben als Text, fremden Temperatureinheiten und Betriebsarten als Text nicht mehr.
+- **Weniger Fehlalarme:** Schwache Batterie, Test oder Stummschaltung eines Melders, Gaszähler, Regensensoren, trockene Pflanzen und der Wassertank eines Saugroboters gelten nicht mehr als Gefahr. „Batteriestand kritisch“ kommt nicht mehr für Hausspeicher, Auto, Handy, Tablet, Saug- und Mähroboter.
+- **Offene Fenster und Türen:** Autotüren, Kühlschrank, Backofen, Briefkasten, Paketbox und Schranktür zählen nicht mehr mit. Eine Haustür, die Home Assistant nur als „Öffnung“ meldet, zählt als Tür.
+- **Status-LEDs sind keine Lampen:** Die Leuchtanzeige von Access Point, Steckdose oder Luftreiniger geht bei „Ganzes Haus aus“ nicht mit aus.
+- **Der richtige Fühler im Raum:** Vorrang hat der echte Raumfühler. Sollwerte, Pufferspeicher, Druckerdüsen, Wechselrichter und Höchstwerte sprechen nicht mehr für einen Raum, und Bodenfeuchte zählt nicht als Luftfeuchte.
+- **Wetterwerte:** Die höchste Böe des Tages oder der Regen der Woche stehen nicht mehr an der Stelle des aktuellen Werts. Luftdruck in Millibar wird jetzt angezeigt.
+- **Am richtigen Platz:** Kühlschrank und Backofen stehen nicht mehr bei den Thermostaten, Kindersicherung und Autoschloss nicht mehr bei den Türschlössern.
+
 ## 0.1.00.23 – Datenschutz, Verläufe und stabile Verbindung
 
 > 📦 **In diesem Paket:** alle Änderungen von 0.1.00.10 bis 0.1.00.23.

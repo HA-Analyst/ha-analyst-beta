@@ -32,7 +32,7 @@ Home Assistant kann beim Öffnen gleich HA Analyst zeigen, am PC und am Handy. D
 | 🛡️ **Sicherheit** | Was offen ist, Gefahrenmeldungen, Wetterwarnungen, Bewegung, Garagentor und Kameras |
 | ⚙️ **Haus & mehr** | Verläufe & Trends zum Vergleichen von Messwerten über Tage, Monate und Jahre, Testbereich mit Szenen, Skripten, Automationen, Tastern und Testnachricht, Alarm & PIN, Gestaltung mit eigenen Farben, Hintergründen, Bildern, Terminmotiven, Kartenstil, eigenen Namen für Bereiche und Wörter wie Etage oder Tür, Schnellwahlen und Designwelten, Erkennen & Verstehen (was HA Analyst erkennt, nachprüfen und anpassen) mit System, Hilfe und Sicherung, Konfiguration |
 
-Licht, Heizung, Beschattung, Medien und Kameras erreichst du auch direkt über die Tasten unten auf der Startseite. Mit „Alles aus“ schaltest du auf den Seiten Licht und Medien einen Raum, eine Etage oder das ganze Haus aus. Auf langen Seiten bringt dich der runde Pfeil unten rechts wieder nach oben.
+Licht, Heizung & Klima, Beschattung, Medien und Kameras erreichst du auch direkt über die Tasten unten auf der Startseite. Mit „Alles aus“ schaltest du auf den Seiten Licht und Medien einen Raum, eine Etage oder das ganze Haus aus. Auf langen Seiten bringt dich der runde Pfeil unten rechts wieder nach oben.
 
 ## ⚙️ Optionen
 
@@ -43,9 +43,9 @@ Licht, Heizung, Beschattung, Medien und Kameras erreichst du auch direkt über d
 
 Weitere Optionen blendet Home Assistant erst ein, wenn du unter der Liste die ungenutzten optionalen Einstellungen anzeigen lässt:
 
-- 🔥 **Heizung:** Heizprogramme und Rückmeldungen. Einfacher geht es in HA Analyst unter **Konfiguration → Heizung**.
+- 🔥 **Heizung:** Heizprogramme und Rückmeldungen. Einfacher geht es in HA Analyst unter **Konfiguration → Heizung & Klima**.
 - 🔒 **Alarm-PIN zurücksetzen:** Nur bei vergessenem PIN einschalten, speichern und die App neu starten. Danach wieder ausschalten.
-- 🔗 **OpenCCU:** Geräteverknüpfungen und Termin der Entkalkungsfahrt lesen, nur für Nutzer einer OpenCCU. Der Termin steht dann auf der Heizungsseite.
+- 🔗 **OpenCCU:** Geräteverknüpfungen und Termin der Entkalkungsfahrt lesen, nur für Nutzer einer OpenCCU. Der Termin steht dann auf der Seite „Heizung & Klima“.
 
 Stehen nach einem Update noch leere 🔥- oder 🔗-Felder in der Liste, sind sie mit leerem Inhalt gespeichert. Sie stören nicht. Zum Ausblenden im Menü oben rechts die Bearbeitung als YAML wählen, die leeren Zeilen löschen und speichern.
 
